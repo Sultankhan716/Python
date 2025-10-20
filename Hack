@@ -1,0 +1,4 @@
+pkg install git -y
+pkg install python
+pkg install python3
+chmod +x
